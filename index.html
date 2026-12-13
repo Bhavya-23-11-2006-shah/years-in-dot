@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f5f0e7" />
+  <meta name="description" content="Years in Dot is a quiet offline journal for Android. Mark the year, save a line from today and keep the moments that matter." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Years in Dot — one day, one dot, one line" />
+  <meta property="og:description" content="A private, offline Android journal. See your year and keep a small memory from each day." />
+  <meta name="application-name" content="Years in Dot" />
+  <title>Years in Dot — a small journal for the whole year</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #f5f0e7;
+      --paper-raised: #fffdf8;
+      --ink: #1b2928;
+      --muted: #66736d;
+      --coral: #df765d;
+      --forest: #203b38;
+      --sage: #dce5da;
+      --line: #ded8cc;
+      --shadow: 0 24px 70px rgba(31, 50, 46, .12), 0 2px 8px rgba(31, 50, 46, .06);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--paper); }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: radial-gradient(80rem 42rem at 50% -20rem, #fffdf7 15%, var(--paper) 72%);
+      font: 16px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+    a { color: inherit; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; border-radius: 4px; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: auto; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 15px; font-weight: 750; letter-spacing: -.02em; text-decoration: none; }
+    .brand-mark { display: grid; grid-template-columns: repeat(3, 5px); gap: 3px; padding: 10px; background: var(--forest); border-radius: 14px; transform: rotate(-4deg); }
+    .brand-mark i { width: 5px; height: 5px; border-radius: 50%; background: #f5f0e7; }
+    .brand-mark i:nth-child(5) { border: 1px solid #f5b392; background: transparent; transform: scale(1.4); }
+    .brand-mark i:nth-child(n+7) { background: #f5b392; }
+    .top-links { display: flex; align-items: center; gap: 24px; font-size: 13px; color: var(--muted); }
+    .top-links a { text-decoration: none; }
+    .top-links a:hover { color: var(--ink); }
+    .top-download { color: var(--forest) !important; font-weight: 700; }
+
+    .hero { display: grid; grid-template-columns: 1.04fr .96fr; align-items: center; gap: 54px; padding: 64px 0 88px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; margin: 0 0 20px; color: var(--muted); font-size: 11px; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 12ch; margin-bottom: 20px; font: 500 clamp(48px, 6.3vw, 76px)/.98 Georgia, "Times New Roman", serif; letter-spacing: -.055em; }
+    h1 em { color: #789088; font-weight: 400; }
+    .lead { max-width: 48ch; margin-bottom: 27px; color: var(--muted); font-size: 17px; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 58px; padding: 0 22px; border: 0; border-radius: 16px; background: var(--forest); color: #fffdf8; box-shadow: 0 10px 22px rgba(32, 59, 56, .18); font-size: 15px; font-weight: 700; text-decoration: none; transition: transform .16s ease, box-shadow .16s ease; }
+    .button:hover { transform: translateY(-2px); box-shadow: 0 16px 28px rgba(32, 59, 56, .22); }
+    .button:active { transform: translateY(0); }
+    .button .arrow { font-size: 19px; line-height: 1; }
+    .secondary { color: var(--muted); font-size: 13px; font-weight: 650; text-decoration: none; padding: 12px 4px; }
+    .download-meta { display: flex; flex-wrap: wrap; gap: 9px 17px; margin-top: 17px; color: var(--muted); font-size: 12px; }
+    .download-meta span { display: inline-flex; align-items: center; gap: 7px; }
+    .download-meta span::before { content: "✓"; display: grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: var(--sage); color: var(--forest); font-size: 10px; font-weight: 800; }
+
+    .year-art { position: relative; min-height: 350px; display: grid; place-items: center; }
+    .year-card { position: relative; width: min(100%, 445px); padding: 29px; overflow: hidden; border: 1px solid rgba(255,255,255,.24); border-radius: 32px; background: linear-gradient(145deg, #274641, #324f48 60%, #81685d); color: #fffdf8; box-shadow: 0 35px 80px rgba(29, 55, 49, .25); transform: rotate(2deg); }
+    .year-card::before, .year-card::after { content: ""; position: absolute; width: 240px; height: 240px; border-radius: 50%; background: rgba(255,255,255,.045); pointer-events: none; }
+    .year-card::before { right: -85px; top: -120px; }
+    .year-card::after { left: -170px; bottom: -190px; }
+    .card-top, .card-bottom { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; }
+    .card-top { color: rgba(255,255,255,.75); font-size: 10px; font-weight: 700; letter-spacing: .15em; }
+    .card-year { margin: 20px 0 0; font: 96px/.9 Georgia, "Times New Roman", serif; letter-spacing: -.07em; }
+    .card-label { margin: 8px 0 23px; color: rgba(255,255,255,.76); font-size: 11px; letter-spacing: .11em; text-transform: uppercase; }
+    .dot-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(15, 1fr); gap: clamp(5px, 1vw, 8px); }
+    .dot-grid i { display: block; aspect-ratio: 1; border-radius: 50%; background: #f4efe4; }
+    .dot-grid i.future { background: #e4775c; }
+    .dot-grid i.today { border: 1.5px solid #ffc7a9; background: transparent; }
+    .dot-grid i.line { background: #c5dacb; }
+    .card-bottom { margin-top: 22px; color: rgba(255,255,255,.75); font: italic 15px Georgia, "Times New Roman", serif; }
+    .sun-mark { width: 29px; height: 29px; border: 1px solid rgba(255,255,255,.45); border-radius: 50%; display: grid; place-items: center; color: #f3b38f; font-size: 15px; }
+    .float-note { position: absolute; right: -10px; bottom: 14px; padding: 14px 17px; border: 1px solid rgba(255,255,255,.8); border-radius: 18px; background: rgba(255,253,248,.86); color: var(--ink); box-shadow: var(--shadow); transform: rotate(-4deg); backdrop-filter: blur(12px); }
+    .float-note small { display: block; color: var(--muted); font-size: 9px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    .float-note strong { display: block; margin-top: 2px; font: italic 17px Georgia, "Times New Roman", serif; }
+
+    .trust { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: rgba(255,253,248,.36); }
+    .trust-row { display: grid; grid-template-columns: repeat(3, 1fr); padding: 23px 0; }
+    .trust-item { display: flex; align-items: center; justify-content: center; gap: 11px; color: var(--muted); font-size: 13px; }
+    .trust-item + .trust-item { border-left: 1px solid var(--line); }
+    .trust-icon { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 12px; background: var(--sage); color: var(--forest); font-size: 16px; }
+
+    section.content { padding: 88px 0; }
+    .section-head { max-width: 620px; margin: 0 auto 38px; text-align: center; }
+    .section-head h2 { margin-bottom: 12px; font: 500 clamp(34px, 4vw, 49px)/1.04 Georgia, "Times New Roman", serif; letter-spacing: -.045em; }
+    .section-head p { margin: 0; color: var(--muted); }
+    .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .feature { min-height: 220px; padding: 24px; border: 1px solid var(--line); border-radius: 24px; background: var(--paper-raised); }
+    .feature-icon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 27px; border-radius: 15px; background: #e8eee4; color: var(--forest); font-size: 19px; }
+    .feature h3 { margin-bottom: 7px; font-size: 16px; }
+    .feature p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    .memory { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: 52px; padding: 36px; border-radius: 32px; background: #e8e6db; }
+    .memory h2 { margin-bottom: 13px; font: 500 clamp(31px, 4vw, 43px)/1.04 Georgia, "Times New Roman", serif; letter-spacing: -.04em; }
+    .memory p { color: var(--muted); }
+    .memory img { display: block; width: 100%; height: auto; border: 1px solid rgba(32,59,56,.14); border-radius: 18px; box-shadow: 0 18px 38px rgba(31,50,46,.14); }
+    .memory-caption { margin: 10px 0 0 !important; font-size: 11px; }
+    .pill { display: inline-flex; padding: 6px 10px; border: 1px solid rgba(32,59,56,.2); border-radius: 999px; color: var(--forest); font-size: 10px; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; }
+
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; counter-reset: step; }
+    .step { padding: 23px; border-radius: 21px; background: var(--paper-raised); border: 1px solid var(--line); counter-increment: step; }
+    .step::before { content: "0" counter(step); display: block; margin-bottom: 18px; color: var(--coral); font: italic 22px Georgia, "Times New Roman", serif; }
+    .step b { display: block; margin-bottom: 6px; font-size: 14px; }
+    .step p { margin: 0; color: var(--muted); font-size: 13px; }
+    .notice { margin-top: 17px; padding: 17px 19px; border: 1px solid #e8c8bb; border-radius: 18px; background: #fbf0e9; color: #6c5046; font-size: 13px; }
+    .notice b { color: #45322d; }
+
+    .faq { max-width: 760px; margin: auto; border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); }
+    summary { position: relative; padding: 18px 34px 18px 0; cursor: pointer; list-style: none; font-weight: 700; font-size: 14px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; position: absolute; right: 3px; top: 14px; color: var(--coral); font-size: 22px; font-weight: 400; }
+    details[open] summary::after { content: "−"; }
+    details p { max-width: 67ch; margin: -3px 0 19px; color: var(--muted); font-size: 14px; }
+
+    .final-cta { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 32px; border-radius: 28px; background: var(--forest); color: #fffdf8; }
+    .final-cta h2 { margin: 0 0 5px; font: 500 32px/1.1 Georgia, "Times New Roman", serif; }
+    .final-cta p { margin: 0; color: rgba(255,255,255,.7); font-size: 13px; }
+    .final-cta .button { flex: 0 0 auto; background: #fffdf8; color: var(--forest); box-shadow: none; }
+    footer { padding: 35px 0 max(36px, env(safe-area-inset-bottom)); color: var(--muted); font-size: 12px; }
+    .foot-row { display: flex; align-items: center; justify-content: space-between; gap: 15px; border-top: 1px solid var(--line); padding-top: 20px; }
+    .foot-row p { margin: 0; }
+    .foot-brand { font-weight: 750; color: var(--ink); }
+    .hash-box { margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper-raised); padding: 14px 16px; }
+    .hash-box summary { padding: 0; font-size: 12px; color: var(--muted); }
+    .hash-box summary::after { top: -7px; }
+    .hash { margin: 11px 0 0; overflow-wrap: anywhere; font: 11px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; color: var(--muted); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    @media (prefers-color-scheme: dark) {
+      :root { --paper:#111b1b; --paper-raised:#182625; --ink:#f4f0e7; --muted:#aab7b0; --line:#33433e; --sage:#263b35; }
+      body { background: radial-gradient(80rem 42rem at 50% -20rem, #263b37 0%, var(--paper) 76%); }
+      .memory { background: #24332f; }
+      .notice { border-color:#5e4439; background:#302721; color:#dbc7bc; }
+      .notice b { color:#fff0e5; }
+      .float-note { background:rgba(24,38,37,.92); }
+      .trust { background:rgba(24,38,37,.45); }
+    }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 32px, 560px); }
+      .topbar { padding: 15px 0; }
+      .top-links { gap: 14px; }
+      .top-links a:not(.top-download) { display:none; }
+      .hero { grid-template-columns: 1fr; gap: 24px; padding: 44px 0 54px; }
+      .hero-copy { text-align: center; }
+      .eyebrow { justify-content: center; }
+      h1 { margin-left:auto; margin-right:auto; font-size: clamp(47px, 12vw, 66px); }
+      .lead { margin-left:auto; margin-right:auto; font-size: 15px; }
+      .actions { justify-content: center; }
+      .download-meta { justify-content: center; }
+      .year-art { min-height: 290px; padding: 0 7px; }
+      .year-card { padding: 22px; }
+      .card-year { font-size: 76px; }
+      .float-note { right: 0; bottom: 0; }
+      .trust-row { grid-template-columns: 1fr; padding: 8px 0; }
+      .trust-item { justify-content: flex-start; padding: 10px 4px; }
+      .trust-item + .trust-item { border-left: 0; border-top: 1px solid var(--line); }
+      section.content { padding: 62px 0; }
+      .feature-grid { grid-template-columns: 1fr; }
+      .feature { min-height: 0; }
+      .feature-icon { margin-bottom: 18px; }
+      .memory { grid-template-columns: 1fr; gap: 24px; padding: 22px; }
+      .steps { grid-template-columns: 1fr; }
+      .step { min-height: 0; }
+      .step::before { margin-bottom: 9px; }
+      .final-cta { align-items: flex-start; flex-direction: column; padding: 25px; }
+      .final-cta h2 { font-size: 28px; }
+      .foot-row { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 390px) {
+      .button { width: 100%; }
+      .secondary { width: 100%; text-align: center; }
+      .year-art { min-height: 260px; }
+      .dot-grid { gap: 4px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#top" aria-label="Years in Dot home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <span>Years in Dot</span>
+    </a>
+    <nav class="top-links" aria-label="Main navigation">
+      <a href="#inside">Inside the app</a>
+      <a href="#widgets">Widgets</a>
+      <a href="#install">Install</a>
+      <a class="top-download" href="#download">Get the app ↓</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="eyebrow">A small journal for the whole year</p>
+        <h1 id="headline">One day.<br />One dot.<br /><em>One line to keep.</em></h1>
+        <p class="lead">Years in Dot turns a busy year into a gentle daily ritual. Write a little, save a photo, and watch your year take shape.</p>
+        <div class="actions" id="download">
+          <a class="button" href="./year-in-dots-2.7-release.apk" download aria-label="Download Years in Dot for Android, APK 3.8 MB">
+            <span>Download for Android</span><span class="arrow" aria-hidden="true">↓</span>
+          </a>
+          <a class="secondary" href="#install">How to install</a>
+        </div>
+        <div class="download-meta" aria-label="Download details">
+          <span>Version 2.7</span><span>3.8 MB APK</span><span>Android 8.0+</span>
+        </div>
+      </div>
+
+      <div class="year-art" aria-label="Illustration of a year shown as daily dots">
+        <div class="year-card">
+          <div class="card-top"><span>YOUR YEAR, IN VIEW</span><span class="sun-mark" aria-hidden="true">✳</span></div>
+          <div class="card-year">2026</div>
+          <div class="card-label">A day is a small thing worth keeping</div>
+          <div class="dot-grid" aria-hidden="true"></div>
+          <div class="card-bottom"><span>Every dot holds a day.</span><span>Keep the good ones.</span></div>
+        </div>
+        <div class="float-note"><small>A note from today</small><strong>“The light stayed late.”</strong></div>
+      </div>
+    </section>
+
+    <div class="trust">
+      <div class="wrap trust-row">
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">◎</span><span>Private by design</span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">⌁</span><span>Works without internet</span></div>
+        <div class="trust-item"><span class="trust-icon" aria-hidden="true">♡</span><span>No account needed</span></div>
+      </div>
+    </div>
+
+    <section class="wrap content" id="inside" aria-labelledby="inside-title">
+      <div class="section-head">
+        <p class="eyebrow">A little space for your days</p>
+        <h2 id="inside-title">Small enough to keep up.<br />Meaningful enough to keep.</h2>
+        <p>No streak pressure or endless feed. Just your year, your notes, and the moments you choose to remember.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-icon" aria-hidden="true">⠿</span><h3>See the whole year</h3><p>One dot for each day. Past days, today and the days ahead form a picture that is yours alone.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">✎</span><h3>Keep one small note</h3><p>Write a line, add a photo and a longer story when you want to remember more.</p></article>
+        <article class="feature"><span class="feature-icon" aria-hidden="true">✦</span><h3>Make room for what matters</h3><p>Mark birthdays and special days, keep countdowns, and make a year card worth sharing.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap content" id="widgets" aria-labelledby="widget-title">
+      <div class="memory">
+        <div>
+          <span class="pill">A new 4×2 widget</span>
+          <h2 id="widget-title">Put a favourite memory right on your home screen.</h2>
+          <p>Glass Memory pairs a photo you choose with this month’s dots in a soft, glass-style frame. Choose or change the photo in Settings. It stays on your phone.</p>
+          <p class="memory-caption">The preview uses a sample sunset illustration. Your widget shows the photo you select.</p>
+        </div>
+        <img src="./glass-memory-preview.png" width="720" height="312" loading="lazy" alt="Glass Memory 4 by 2 widget preview with a sunset illustration, the month, and a dot calendar" />
+      </div>
+    </section>
+
+    <section class="wrap content" id="install" aria-labelledby="install-title">
+      <div class="section-head">
+        <p class="eyebrow">Three quick steps</p>
+        <h2 id="install-title">On your phone in a moment.</h2>
+        <p>Years in Dot is currently shared as a directly downloadable Android app.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><b>Download the APK</b><p>Tap “Download for Android” above. The installer file will appear in your Downloads.</p></article>
+        <article class="step"><b>Allow this install</b><p>If asked, allow your browser or file manager to install apps from this source.</p></article>
+        <article class="step"><b>Install and open</b><p>Confirm Install, open Years in Dot, and tap a day to begin your year.</p></article>
+      </div>
+      <div class="notice"><b>Updating from a test build?</b> The release may not install over a debug build. Back up your notes in <b>Settings → Back up</b>, uninstall the test build, install this release, then restore. Uninstalling removes the data currently on the phone.</div>
+    </section>
+
+    <section class="wrap content" aria-labelledby="faq-title">
+      <div class="section-head"><p class="eyebrow">Good to know</p><h2 id="faq-title">A few answers.</h2></div>
+      <div class="faq">
+        <details><summary>Does the app need an account or internet?</summary><p>No. Your journal works offline and the app does not request internet access or require an account.</p></details>
+        <details><summary>Where are my notes and photos stored?</summary><p>They are stored on your phone. Use Settings → Back up to make a backup file you control. The Glass Memory widget photo stays on the phone and is not included in diary backups.</p></details>
+        <details><summary>Which phones are supported?</summary><p>Android 8.0 (Oreo) or newer.</p></details>
+        <details><summary>How can I check the download?</summary><p>Compare the APK’s SHA-256 fingerprint with the value below. It must match exactly.</p>
+          <div class="hash-box"><div class="hash">SHA-256 · 99188304849332367672fff18badbbf9143cad12cde736ae7d80e268b4f28323</div></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap content" aria-label="Download Years in Dot">
+      <div class="final-cta">
+        <div><h2>Keep a little of this year.</h2><p>Years in Dot for Android · version 2.7 · checked 2026-12-14</p></div>
+        <a class="button" href="./year-in-dots-2.7-release.apk" download><span>Download the app</span><span class="arrow" aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="foot-row"><p><span class="foot-brand">Years in Dot</span> · one dot for every day.</p><p>Android 8.0+ · offline · no account</p></div>
+  </footer>
+  <script>
+    const grid = document.querySelector('.dot-grid');
+    const total = 365;
+    const gone = 347;
+    const today = Math.min(gone, total - 1);
+    for (let i = 0; i < total; i++) {
+      const dot = document.createElement('i');
+      if (i < gone) dot.className = (i % 13 === 5) ? 'line' : '';
+      else if (i === today) dot.className = 'today';
+      else dot.className = 'future';
+      grid.appendChild(dot);
+    }
+  </script>
+</body>
+</html>
+
