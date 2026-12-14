@@ -1,6 +1,6 @@
 {
-  "apkFile": "year-in-dots-2.14-release.apk",
-  "versionName": "2.14",
-  "releaseNotes": "More reliable saves for journal entries, special days, month notes and countdowns. Improved photo imports and clear errors when a save fails.",
-  "versionCode": 34
+  "apkFile": "year-in-dots-2.15-release.apk",
+  "versionName": "2.15",
+  "releaseNotes": "Fixed personal photo widget updates: replacing a photo refreshes its preview and home-screen widget, and widget setup waits for the new photo to finish saving.",
+  "versionCode": 35
 }
