@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+  <title id="title">A photo and a month of days in dots</title>
+  <desc id="desc">A softly frosted black glass widget with a private photo area and a monochrome grid of monthly dots.</desc>
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29292d"/><stop offset=".58" stop-color="#161619"/><stop offset="1" stop-color="#252529"/></linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#77777b"/><stop offset="1" stop-color="#303034"/></linearGradient>
+    <clipPath id="photo-clip"><rect x="26" y="26" width="322" height="378" rx="26"/></clipPath>
+    <filter id="soft"><feGaussianBlur stdDeviation="15"/></filter>
+  </defs>
+  <rect x="4" y="4" width="892" height="422" rx="38" fill="url(#glass)" stroke="#77777c" stroke-opacity=".66" stroke-width="2"/>
+  <rect x="10" y="10" width="880" height="410" rx="33" fill="none" stroke="#fff" stroke-opacity=".09"/>
+  <ellipse cx="170" cy="40" rx="220" ry="70" fill="#fff" opacity=".07" filter="url(#soft)"/>
+  <g clip-path="url(#photo-clip)">
+    <rect x="26" y="26" width="322" height="378" fill="url(#photo)"/>
+    <circle cx="266" cy="106" r="45" fill="#e1e1df" opacity=".74"/>
+    <path d="M20 288 112 178l68 72 68-102 110 141v126H20Z" fill="#525257"/>
+    <path d="m18 321 106-95 63 66 73-76 111 93v107H18Z" fill="#37373c"/>
+    <path d="m22 354 104-65 64 53 72-56 109 75v63H22Z" fill="#26262a"/>
+    <rect x="26" y="26" width="322" height="378" fill="#fff" opacity=".035"/>
+  </g>
+  <rect x="26" y="26" width="322" height="378" rx="26" fill="none" stroke="#fff" stroke-opacity=".34"/>
+  <text x="391" y="81" fill="#d5d5d7" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">YOUR MONTH</text>
+  <text x="390" y="120" fill="#f5f5f2" font-family="Georgia,serif" font-size="34">A little, day by day.</text>
+  <text x="392" y="153" fill="#a9a9ae" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="1">ONE DOT FOR EACH DATE</text>
+  <g fill="#eee" opacity=".9">
+    <circle cx="403" cy="214" r="10"/><circle cx="450" cy="214" r="10"/><circle cx="497" cy="214" r="10"/><circle cx="544" cy="214" r="10"/><circle cx="591" cy="214" r="10"/><circle cx="638" cy="214" r="10"/><circle cx="685" cy="214" r="10"/>
+    <circle cx="403" cy="263" r="10"/><circle cx="450" cy="263" r="10"/><circle cx="497" cy="263" r="10"/><circle cx="544" cy="263" r="10"/><circle cx="591" cy="263" r="10"/>
+    <circle cx="403" cy="312" r="10"/><circle cx="450" cy="312" r="10"/><circle cx="497" cy="312" r="10"/>
+  </g>
+  <g fill="#8a8a90" opacity=".64">
+    <circle cx="732" cy="214" r="10"/><circle cx="779" cy="214" r="10"/><circle cx="826" cy="214" r="10"/>
+    <circle cx="638" cy="263" r="10"/><circle cx="685" cy="263" r="10"/><circle cx="732" cy="263" r="10"/><circle cx="779" cy="263" r="10"/><circle cx="826" cy="263" r="10"/>
+    <circle cx="544" cy="312" r="10"/><circle cx="591" cy="312" r="10"/><circle cx="638" cy="312" r="10"/><circle cx="685" cy="312" r="10"/><circle cx="732" cy="312" r="10"/><circle cx="779" cy="312" r="10"/><circle cx="826" cy="312" r="10"/>
+  </g>
+  <circle cx="544" cy="263" r="15" fill="none" stroke="#fafaf7" stroke-width="2"/>
+  <text x="392" y="371" fill="#c5c5c8" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">A SMALL WINDOW INTO YOUR DAYS</text>
+</svg>

@@ -26,7 +26,7 @@
 Choose a picture of someone you love, a favourite place, or anything you want to see each day. Pick it while adding the widget and it stays saved until you change it in Settings. The photo stays on your phone. **Glass has a softly frosted, translucent tint** that keeps a gentle hint of wallpaper visible while keeping the calendar easy to read.
 
 <div align="center">
-  <img src="assets/photo-month-widget.png" alt="4 by 2 personal photo and month widget in softly frosted Glass style, shown with a sample sunset illustration" width="760" />
+  <img src="assets/photo-month-widget.svg" alt="4 by 2 personal photo and month widget in monochrome softly frosted Glass style" width="760" />
   <br />
   <sub>Preview artwork is illustrative. The widget displays the photo you choose on your phone.</sub>
 </div>
@@ -45,7 +45,7 @@ A normal app update keeps the data already on the phone; you do not need to expo
 
 ## Get the app
 
-**Latest release: 2.20** · Android 8.0+ · 3.85 MB
+**Latest release: 2.20** · Android 8.0+ · 3.87 MB
 
 1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.20-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
@@ -58,7 +58,7 @@ Already have an earlier version? This release uses the same signing key and can 
 SHA-256:
 
 ```text
-5ae387d1222d85f9ffa14356b27cb278b3226ab6b893c7150362c0df2436a1d2
+273de3d863daebe65b0f5033a7d1cd49a9e89071dcbbc2b18cbe6b45baad24e6
 ```
 
 ## Privacy, simply
