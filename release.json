@@ -1,6 +1,6 @@
 {
-  "apkFile": "year-in-dots-2.16-release.apk",
-  "versionName": "2.16",
-  "releaseNotes": "Fixed Time Portal refreshes: saving or deleting a journal memory now redraws the widget immediately, instead of waiting for a background refresh.",
-  "versionCode": 36
+  "apkFile": "year-in-dots-2.18-release.apk",
+  "versionName": "2.18",
+  "releaseNotes": "Removed the Time Portal home-screen widget and its listing from the download website.",
+  "versionCode": 38
 }
