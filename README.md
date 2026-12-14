@@ -37,7 +37,7 @@ The new 4×2 Time Portal revisits a saved, non-future journal entry. It shows th
 
 ## Get the app
 
-**Latest release: 2.12** · Android 8.0+ · 3.67 MB
+**Latest release: 2.12** · Android 8.0+ · 3.85 MB
 
 1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.12-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
@@ -65,5 +65,6 @@ When online, the app checks the public `release.json` file for a newer version a
 ## About this repository
 
 This repository publishes the **official download website, widget preview, and signed Android releases**. It does not contain the Android app's source code. Start at the [download website](https://bhavya-23-11-2006-shah.github.io/years-in-dot/) for the latest release and installation details.
+
 
 
