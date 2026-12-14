@@ -5,7 +5,7 @@
   <p>
     <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/"><strong>VISIT THE WEBSITE</strong></a>
     &nbsp; · &nbsp;
-    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.9-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
+    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.10-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
   </p>
   <p>Android 8.0+ &nbsp;·&nbsp; Private by design &nbsp;·&nbsp; Works offline</p>
 </div>
@@ -18,35 +18,35 @@
 
 | See the year | Keep the moments | Make it yours |
 |:--|:--|:--|
-| A calm 365-day dot calendar, with today easy to find. | Add a line, a photo, or a longer story to any day. | Choose a pure black or white app theme. Set widgets to black, white, or transparent Glass. |
-| Home-screen widgets for the year, month, and days left. | Mark birthdays and special days; keep countdowns. | Put a personal photo in the 4×2 photo widget. It stays separate from diary entries. |
+| A calm 365-day dot calendar, with today easy to find. | Add a line, a photo, or a longer story to any day. | Choose a pure black or white app theme. Set widgets to black, white, or frosted Glass. |
+| Home-screen widgets for the year, month, and days left. | Mark birthdays and special days; keep countdowns. | Choose a personal photo while adding the 4×2 widget; replace it later in Settings. |
 
 ## The Glass photo widget
 
-Choose a picture of someone you love, a favourite place, or anything you want to see each day. The photo stays on your phone. **Glass means a transparent widget background**, so your wallpaper shows through.
+Choose a picture of someone you love, a favourite place, or anything you want to see each day. Pick it while adding the widget and it stays saved until you change it in Settings. The photo stays on your phone. **Glass has a softly frosted, translucent tint** that keeps a gentle hint of wallpaper visible while keeping the calendar easy to read.
 
 <div align="center">
-  <img src="assets/photo-month-widget.png" alt="4 by 2 personal photo and month widget in transparent Glass style, shown with a sample sunset illustration" width="760" />
+  <img src="assets/photo-month-widget.png" alt="4 by 2 personal photo and month widget in softly frosted Glass style, shown with a sample sunset illustration" width="760" />
   <br />
   <sub>Preview artwork is illustrative. The widget displays the photo you choose on your phone.</sub>
 </div>
 
 ## Get the app
 
-**Latest release: 2.9** · Android 8.0+ · 3.83 MB
+**Latest release: 2.10** · Android 8.0+ · 3.83 MB
 
-1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.9-release.apk) to your Android phone.
+1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.10-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
 3. Tap **Install**, then open **Years in Dot**.
 
-Already have 2.8? This release uses the same signing key and can update it in place.
+Already have 2.9? This release uses the same signing key and can update it in place.
 
 ### Verify the download
 
 SHA-256:
 
 ```text
-923247df4902e7e0b67c572a10da3122850c1c1d597002091c81ac0f56969641
+da9c03ca88ae0dab33d42cac150639cfc6a4613ad1bdc19ff277ebf551d967ee
 ```
 
 ## Privacy, simply
