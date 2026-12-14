@@ -1,6 +1,6 @@
 {
-  "apkFile": "year-in-dots-2.18-release.apk",
-  "versionName": "2.18",
-  "releaseNotes": "Removed the Time Portal home-screen widget and its listing from the download website.",
-  "versionCode": 38
+  "apkFile": "year-in-dots-2.19-release.apk",
+  "versionName": "2.19",
+  "releaseNotes": "Added custom colors for past, future, and today's dots across the year calendar and widgets, with preview, reset, and backup support.",
+  "versionCode": 39
 }

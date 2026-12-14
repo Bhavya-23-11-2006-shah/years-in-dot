@@ -5,7 +5,7 @@
   <p>
     <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/"><strong>VISIT THE WEBSITE</strong></a>
     &nbsp; · &nbsp;
-    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.18-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
+    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.19-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
   </p>
   <p>Android 8.0+ &nbsp;·&nbsp; Private by design &nbsp;·&nbsp; Works offline</p>
 </div>
@@ -35,7 +35,7 @@ Choose a picture of someone you love, a favourite place, or anything you want to
 
 Journal entries, special days, month notes and countdowns now wait for their database write to finish before the app leaves the editor. If a write fails, the editor keeps your changes and shows an error so you can retry. Photo import supports modern image formats and reports failures instead of silently doing nothing.
 
-The personal photo widget now refreshes its preview and home-screen image when you replace its photo. While adding the widget, the add button waits until the selected image is saved and the widget has refreshed.
+The personal photo widget now refreshes its preview and home-screen image when you replace its photo. While adding the widget, the add button waits until the selected image is saved and the widget has refreshed. Choose separate colors for past days, future days and today from Settings; the choices appear in the calendar and widgets, can be previewed or reset, and are included in manual backups.
 
 ## Photos and backups
 
@@ -45,9 +45,9 @@ A normal app update keeps the data already on the phone; you do not need to expo
 
 ## Get the app
 
-**Latest release: 2.18** · Android 8.0+ · 3.85 MB
+**Latest release: 2.19** · Android 8.0+ · 3.85 MB
 
-1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.18-release.apk) to your Android phone.
+1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.19-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
 3. Tap **Install**, then open **Years in Dot**.
 
@@ -58,7 +58,7 @@ Already have an earlier version? This release uses the same signing key and can 
 SHA-256:
 
 ```text
-82f92a61f2d63a167e337dd4622b5e84733dfc5d7f7cd650b51b2ce2508e41fa
+5ae387d1222d85f9ffa14356b27cb278b3226ab6b893c7150362c0df2436a1d2
 ```
 
 ## Privacy, simply
