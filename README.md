@@ -5,7 +5,7 @@
   <p>
     <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/"><strong>VISIT THE WEBSITE</strong></a>
     &nbsp; · &nbsp;
-    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.10-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
+    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.12-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
   </p>
   <p>Android 8.0+ &nbsp;·&nbsp; Private by design &nbsp;·&nbsp; Works offline</p>
 </div>
@@ -19,7 +19,7 @@
 | See the year | Keep the moments | Make it yours |
 |:--|:--|:--|
 | A calm 365-day dot calendar, with today easy to find. | Add a line, a photo, or a longer story to any day. | Choose a pure black or white app theme. Set widgets to black, white, or frosted Glass. |
-| Home-screen widgets for the year, month, and days left. | Mark birthdays and special days; keep countdowns. | Choose a personal photo while adding the 4×2 widget; replace it later in Settings. |
+| Home-screen widgets for the year, month, days left, and saved memories. | Mark birthdays and special days; keep countdowns. | Choose a personal photo while adding the 4×2 widget; replace it later in Settings. |
 
 ## The Glass photo widget
 
@@ -31,22 +31,26 @@ Choose a picture of someone you love, a favourite place, or anything you want to
   <sub>Preview artwork is illustrative. The widget displays the photo you choose on your phone.</sub>
 </div>
 
+## Time Portal memory widget
+
+The new 4×2 Time Portal revisits a saved, non-future journal entry. It shows the entry photo when available, follows your selected widget style, and opens the memory when tapped. Choose **Another memory** to cycle through saved days.
+
 ## Get the app
 
-**Latest release: 2.11** · Android 8.0+ · 3.85 MB
+**Latest release: 2.12** · Android 8.0+ · 3.67 MB
 
-1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.11-release.apk) to your Android phone.
+1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.12-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
 3. Tap **Install**, then open **Years in Dot**.
 
-Already have 2.10? This release uses the same signing key and can update it in place.
+Already have 2.11? This release uses the same signing key and can update it in place.
 
 ### Verify the download
 
 SHA-256:
 
 ```text
-dc10f5ff85d5e8fd548da104669c9dfc460c62cd944d532a406f143c2653c73b
+10b11542b4d62c8a883194cc2a3165eaa546a7cce065ca6456673c6cd60c6004
 ```
 
 ## Privacy, simply
@@ -61,3 +65,4 @@ When online, the app checks the public `release.json` file for a newer version a
 ## About this repository
 
 This repository publishes the **official download website, widget preview, and signed Android releases**. It does not contain the Android app's source code. Start at the [download website](https://bhavya-23-11-2006-shah.github.io/years-in-dot/) for the latest release and installation details.
+

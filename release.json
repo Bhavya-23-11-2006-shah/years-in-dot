@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "2.11",
-  "apkFile": "year-in-dots-2.11-release.apk",
-  "releaseNotes": "In-app update alerts, photo-widget setup, and a softer frosted Glass style."
+  "versionCode": 32,
+  "versionName": "2.12",
+  "apkFile": "year-in-dots-2.12-release.apk",
+  "releaseNotes": "A new 4×2 Time Portal widget revisits saved journal memories. Tap to open a memory or cycle through saved days."
 }
