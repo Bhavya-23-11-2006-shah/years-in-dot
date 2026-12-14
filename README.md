@@ -5,7 +5,7 @@
   <p>
     <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/"><strong>VISIT THE WEBSITE</strong></a>
     &nbsp; · &nbsp;
-    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.15-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
+    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.16-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
   </p>
   <p>Android 8.0+ &nbsp;·&nbsp; Private by design &nbsp;·&nbsp; Works offline</p>
 </div>
@@ -39,7 +39,7 @@ The new 4×2 Time Portal revisits a saved, non-future journal entry. It shows th
 
 Journal entries, special days, month notes and countdowns now wait for their database write to finish before the app leaves the editor. If a write fails, the editor keeps your changes and shows an error so you can retry. Photo import supports modern image formats and reports failures instead of silently doing nothing.
 
-The personal photo widget now refreshes its preview and home-screen image when you replace its photo. While adding the widget, the add button waits until the selected image is saved and the widget has refreshed.
+The personal photo widget now refreshes its preview and home-screen image when you replace its photo. While adding the widget, the add button waits until the selected image is saved and the widget has refreshed. The Time Portal now redraws immediately when you save or remove a journal memory, so it does not wait for a background refresh.
 
 ## Photos and backups
 
@@ -49,9 +49,9 @@ A normal app update keeps the data already on the phone; you do not need to expo
 
 ## Get the app
 
-**Latest release: 2.15** · Android 8.0+ · 3.85 MB
+**Latest release: 2.16** · Android 8.0+ · 3.85 MB
 
-1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.15-release.apk) to your Android phone.
+1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.16-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
 3. Tap **Install**, then open **Years in Dot**.
 
@@ -62,7 +62,7 @@ Already have an earlier version? This release uses the same signing key and can 
 SHA-256:
 
 ```text
-899a893dd81b53183cc7b36112c2f092c33b1cf8f4126ee75464f709d906cd14
+8e61471fd34cb5cf9f6bb03a8e780b6d800238bdcfe398610c9a654cffa43ac7
 ```
 
 ## Privacy, simply

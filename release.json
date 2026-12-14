@@ -1,6 +1,6 @@
 {
-  "apkFile": "year-in-dots-2.15-release.apk",
-  "versionName": "2.15",
-  "releaseNotes": "Fixed personal photo widget updates: replacing a photo refreshes its preview and home-screen widget, and widget setup waits for the new photo to finish saving.",
-  "versionCode": 35
+  "apkFile": "year-in-dots-2.16-release.apk",
+  "versionName": "2.16",
+  "releaseNotes": "Fixed Time Portal refreshes: saving or deleting a journal memory now redraws the widget immediately, instead of waiting for a background refresh.",
+  "versionCode": 36
 }
