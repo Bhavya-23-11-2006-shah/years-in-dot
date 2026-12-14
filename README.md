@@ -33,28 +33,30 @@ Choose a picture of someone you love, a favourite place, or anything you want to
 
 ## Get the app
 
-**Latest release: 2.10** · Android 8.0+ · 3.83 MB
+**Latest release: 2.11** · Android 8.0+ · 3.85 MB
 
-1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.10-release.apk) to your Android phone.
+1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.11-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
 3. Tap **Install**, then open **Years in Dot**.
 
-Already have 2.9? This release uses the same signing key and can update it in place.
+Already have 2.10? This release uses the same signing key and can update it in place.
 
 ### Verify the download
 
 SHA-256:
 
 ```text
-da9c03ca88ae0dab33d42cac150639cfc6a4613ad1bdc19ff277ebf551d967ee
+dc10f5ff85d5e8fd548da104669c9dfc460c62cd944d532a406f143c2653c73b
 ```
 
 ## Privacy, simply
 
-- No account and no internet connection needed.
+- No account needed. Journaling works offline; internet is used only for the lightweight release check and APK download.
 - Your notes and photos stay on your phone.
 - The personal widget photo is stored locally and kept separate from diary entries and backups.
 - Backups are files you choose to save and restore.
+
+When online, the app checks the public `release.json` file for a newer version and shows a download option in the app. This check sends no journal data.
 
 ## About this repository
 
