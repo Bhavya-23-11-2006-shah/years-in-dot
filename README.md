@@ -5,7 +5,7 @@
   <p>
     <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/"><strong>VISIT THE WEBSITE</strong></a>
     &nbsp; · &nbsp;
-    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.13-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
+    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.14-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
   </p>
   <p>Android 8.0+ &nbsp;·&nbsp; Private by design &nbsp;·&nbsp; Works offline</p>
 </div>
@@ -35,6 +35,10 @@ Choose a picture of someone you love, a favourite place, or anything you want to
 
 The new 4×2 Time Portal revisits a saved, non-future journal entry. It shows the entry photo when available, follows your selected widget style, and opens the memory when tapped. Choose **Another memory** to cycle through saved days.
 
+## More reliable saves
+
+Journal entries, special days, month notes and countdowns now wait for their database write to finish before the app leaves the editor. If a write fails, the editor keeps your changes and shows an error so you can retry. Photo import supports modern image formats and reports failures instead of silently doing nothing.
+
 ## Photos and backups
 
 The photo picker now imports large and newer phone image formats into private app storage, so the widget does not depend on the original gallery file. Replacing a photo keeps the previous one until the new copy is safely saved. Manual backup files now include the personal widget photo too. Android device backup can also save the app database, photos, and settings when enabled in the phone's backup settings.
@@ -43,20 +47,20 @@ A normal app update keeps the data already on the phone; you do not need to expo
 
 ## Get the app
 
-**Latest release: 2.13** · Android 8.0+ · 3.85 MB
+**Latest release: 2.14** · Android 8.0+ · 3.85 MB
 
-1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.13-release.apk) to your Android phone.
+1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.14-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
 3. Tap **Install**, then open **Years in Dot**.
 
-Already have 2.12? This release uses the same signing key and can update it in place.
+Already have 2.13? This release uses the same signing key and can update it in place.
 
 ### Verify the download
 
 SHA-256:
 
 ```text
-8ff0b37cf5f69df778caf077aec3aec018fa5362743c78eea4b9ecbcd3957ca8
+a80e0c7df79fa21d640a2675c19755caa7526f07766a9944034e11fb22521411
 ```
 
 ## Privacy, simply
@@ -71,6 +75,7 @@ When online, the app checks the public `release.json` file for a newer version a
 ## About this repository
 
 This repository publishes the **official download website, widget preview, and signed Android releases**. It does not contain the Android app's source code. Start at the [download website](https://bhavya-23-11-2006-shah.github.io/years-in-dot/) for the latest release and installation details.
+
 
 
 

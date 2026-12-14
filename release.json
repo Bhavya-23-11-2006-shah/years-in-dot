@@ -1,6 +1,6 @@
 {
-  "apkFile": "year-in-dots-2.13-release.apk",
-  "versionCode": 33,
-  "releaseNotes": "More reliable photo imports, Android device backup and restore for app data, and widget photos included in manual backups.",
-  "versionName": "2.13"
+  "apkFile": "year-in-dots-2.14-release.apk",
+  "versionName": "2.14",
+  "releaseNotes": "More reliable saves for journal entries, special days, month notes and countdowns. Improved photo imports and clear errors when a save fails.",
+  "versionCode": 34
 }
