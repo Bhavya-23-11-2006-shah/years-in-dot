@@ -5,7 +5,7 @@
   <p>
     <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/"><strong>VISIT THE WEBSITE</strong></a>
     &nbsp; · &nbsp;
-    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.12-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
+    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.13-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
   </p>
   <p>Android 8.0+ &nbsp;·&nbsp; Private by design &nbsp;·&nbsp; Works offline</p>
 </div>
@@ -35,36 +35,45 @@ Choose a picture of someone you love, a favourite place, or anything you want to
 
 The new 4×2 Time Portal revisits a saved, non-future journal entry. It shows the entry photo when available, follows your selected widget style, and opens the memory when tapped. Choose **Another memory** to cycle through saved days.
 
+## Photos and backups
+
+The photo picker now imports large and newer phone image formats into private app storage, so the widget does not depend on the original gallery file. Replacing a photo keeps the previous one until the new copy is safely saved. Manual backup files now include the personal widget photo too. Android device backup can also save the app database, photos, and settings when enabled in the phone's backup settings.
+
+A normal app update keeps the data already on the phone; you do not need to export a backup for every version update. Android device backup is an extra recovery option if app data is removed or the phone is replaced.
+
 ## Get the app
 
-**Latest release: 2.12** · Android 8.0+ · 3.85 MB
+**Latest release: 2.13** · Android 8.0+ · 3.85 MB
 
-1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.12-release.apk) to your Android phone.
+1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.13-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
 3. Tap **Install**, then open **Years in Dot**.
 
-Already have 2.11? This release uses the same signing key and can update it in place.
+Already have 2.12? This release uses the same signing key and can update it in place.
 
 ### Verify the download
 
 SHA-256:
 
 ```text
-d97d52280ac2ba452612f24b89f90c816cd64c372a13c5670b5602b135ffd8eb
+8ff0b37cf5f69df778caf077aec3aec018fa5362743c78eea4b9ecbcd3957ca8
 ```
 
 ## Privacy, simply
 
-- No account needed. Journaling works offline; internet is used only for the lightweight release check and APK download.
-- Your notes and photos stay on your phone.
-- The personal widget photo is stored locally and kept separate from diary entries and backups.
-- Backups are files you choose to save and restore.
+- No account needed. Journaling works offline; the app uses internet for the lightweight release check and APK download. Android device backup is managed separately by your phone.
+- Your notes and photos are stored on your phone by default. If Android device backup is enabled, Android may also save app data to your Google backup account.
+- The personal widget photo is stored separately from journal entries and included in manual and Android device backups.
+- Manual backups remain available, and Android can back up app data automatically when device backup is enabled. A normal app update also keeps the data already on the phone.
 
 When online, the app checks the public `release.json` file for a newer version and shows a download option in the app. This check sends no journal data.
 
 ## About this repository
 
 This repository publishes the **official download website, widget preview, and signed Android releases**. It does not contain the Android app's source code. Start at the [download website](https://bhavya-23-11-2006-shah.github.io/years-in-dot/) for the latest release and installation details.
+
+
+
 
 
 

@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "2.12",
-  "apkFile": "year-in-dots-2.12-release.apk",
-  "releaseNotes": "A new 4×2 Time Portal widget revisits saved journal memories. Tap to open a memory or cycle through saved days."
+  "apkFile": "year-in-dots-2.13-release.apk",
+  "versionCode": 33,
+  "releaseNotes": "More reliable photo imports, Android device backup and restore for app data, and widget photos included in manual backups.",
+  "versionName": "2.13"
 }
