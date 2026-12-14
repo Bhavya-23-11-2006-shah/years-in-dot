@@ -50,7 +50,7 @@ Already have 2.11? This release uses the same signing key and can update it in p
 SHA-256:
 
 ```text
-10b11542b4d62c8a883194cc2a3165eaa546a7cce065ca6456673c6cd60c6004
+d97d52280ac2ba452612f24b89f90c816cd64c372a13c5670b5602b135ffd8eb
 ```
 
 ## Privacy, simply
@@ -65,4 +65,5 @@ When online, the app checks the public `release.json` file for a newer version a
 ## About this repository
 
 This repository publishes the **official download website, widget preview, and signed Android releases**. It does not contain the Android app's source code. Start at the [download website](https://bhavya-23-11-2006-shah.github.io/years-in-dot/) for the latest release and installation details.
+
 
