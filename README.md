@@ -5,7 +5,7 @@
   <p>
     <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/"><strong>VISIT THE WEBSITE</strong></a>
     &nbsp; · &nbsp;
-    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.21-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
+    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.22-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
   </p>
   <p>Android 8.0+ &nbsp;·&nbsp; Private by design &nbsp;·&nbsp; Works offline</p>
 </div>
@@ -45,9 +45,9 @@ A normal app update keeps the data already on the phone; you do not need to expo
 
 ## Get the app
 
-**Latest release: 2.21** · Android 8.0+ · 3.87 MB
+**Latest release: 2.22** · Android 8.0+ · 3.89 MB
 
-1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.21-release.apk) to your Android phone.
+1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.22-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
 3. Tap **Install**, then open **Years in Dot**.
 
@@ -58,7 +58,7 @@ Already have an earlier version? This release uses the same signing key and can 
 SHA-256:
 
 ```text
-d7b7dfc36e5a5135699eb7faf0b0df01bbe44442d149a228b30541c33d93a3a0
+1b53c2ac9c8caaad0c6c33f9b8953dfda7e828d62c9946d989deb1384ae585fd
 ```
 
 ## Privacy, simply

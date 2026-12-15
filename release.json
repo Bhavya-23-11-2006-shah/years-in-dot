@@ -1,6 +1,6 @@
 {
-  "apkFile": "year-in-dots-2.21-release.apk",
-  "versionName": "2.21",
-  "releaseNotes": "Introduced a high-contrast black-and-white app icon with Android themed monochrome icon support.",
-  "versionCode": 41
+  "apkFile": "year-in-dots-2.22-release.apk",
+  "versionName": "2.22",
+  "releaseNotes": "Photo memories now appear in the year calendar and in a browsable monthly memory strip.",
+  "versionCode": 42
 }
