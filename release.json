@@ -1,6 +1,6 @@
 {
-  "apkFile": "year-in-dots-2.22-release.apk",
-  "versionName": "2.22",
-  "releaseNotes": "Photo memories now appear in the year calendar and in a browsable monthly memory strip.",
-  "versionCode": 42
+  "apkFile": "year-in-dots-2.23-release.apk",
+  "versionName": "2.23",
+  "releaseNotes": "Added Yearlight, a new 4x2 home-screen widget with your chosen photo at the center of the year's dots.",
+  "versionCode": 43
 }

@@ -5,7 +5,7 @@
   <p>
     <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/"><strong>VISIT THE WEBSITE</strong></a>
     &nbsp; · &nbsp;
-    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.22-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
+    <a href="https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.23-release.apk"><strong>DOWNLOAD FOR ANDROID</strong></a>
   </p>
   <p>Android 8.0+ &nbsp;·&nbsp; Private by design &nbsp;·&nbsp; Works offline</p>
 </div>
@@ -19,7 +19,7 @@
 | See the year | Keep the moments | Make it yours |
 |:--|:--|:--|
 | A calm 365-day dot calendar, with today easy to find. | Add a line, a photo, or a longer story to any day. | Choose a pure black or white app theme. Set widgets to black, white, or frosted Glass. |
-| Home-screen widgets for the year, month, days left, and saved memories. | Mark birthdays and special days; keep countdowns. | Choose a personal photo while adding the 4×2 widget; replace it later in Settings. |
+| Home-screen widgets for year, month, countdowns, personal photos, and Yearlight’s full-year dot orbit. | Mark birthdays and special days; keep countdowns. | Choose a personal photo while adding the 4×2 widget; replace it later in Settings. |
 
 ## The Glass photo widget
 
@@ -45,9 +45,9 @@ A normal app update keeps the data already on the phone; you do not need to expo
 
 ## Get the app
 
-**Latest release: 2.22** · Android 8.0+ · 3.89 MB
+**Latest release: 2.23** · Android 8.0+ · 3.89 MB
 
-1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.22-release.apk) to your Android phone.
+1. [Download the signed APK](https://bhavya-23-11-2006-shah.github.io/years-in-dot/year-in-dots-2.23-release.apk) to your Android phone.
 2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps.
 3. Tap **Install**, then open **Years in Dot**.
 
@@ -58,7 +58,7 @@ Already have an earlier version? This release uses the same signing key and can 
 SHA-256:
 
 ```text
-1b53c2ac9c8caaad0c6c33f9b8953dfda7e828d62c9946d989deb1384ae585fd
+ab79ca48596a680b0bf93dda80b541a405c4dfa3b5a077aab87714ebf08a7e7b
 ```
 
 ## Privacy, simply
