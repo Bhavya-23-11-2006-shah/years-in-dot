@@ -1,6 +1,6 @@
 {
-  "apkFile": "year-in-dots-2.20-release.apk",
-  "versionName": "2.20",
-  "releaseNotes": "Fixed default dot color backup restore, improved color accessibility labels, hardened widget refresh handling, and made dates follow the device language.",
-  "versionCode": 40
+  "apkFile": "year-in-dots-2.21-release.apk",
+  "versionName": "2.21",
+  "releaseNotes": "Introduced a high-contrast black-and-white app icon with Android themed monochrome icon support.",
+  "versionCode": 41
 }
