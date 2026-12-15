@@ -1,6 +1,6 @@
 {
-  "apkFile": "year-in-dots-2.23-release.apk",
-  "versionName": "2.23",
-  "releaseNotes": "Added Yearlight, a new 4x2 home-screen widget with your chosen photo at the center of the year's dots.",
-  "versionCode": 43
+  "apkFile": "year-in-dots-2.24-release.apk",
+  "versionName": "2.24",
+  "releaseNotes": "Added a separate 4x2 Month Memories widget. It shows saved photo memories on their dates in the month grid beside your chosen photo.",
+  "versionCode": 44
 }

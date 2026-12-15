@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090a0e"/><stop offset=".52" stop-color="#17181d"/><stop offset="1" stop-color="#0d1014"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".24"/><stop offset=".48" stop-color="#e2e0de" stop-opacity=".11"/><stop offset="1" stop-color="#fff" stop-opacity=".055"/></linearGradient>
+ <linearGradient id="mainPhoto" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9ba9c"/><stop offset=".45" stop-color="#a97878"/><stop offset="1" stop-color="#314852"/></linearGradient>
+ <linearGradient id="memoryA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5c79f"/><stop offset=".55" stop-color="#ba7c70"/><stop offset="1" stop-color="#40515d"/></linearGradient>
+ <linearGradient id="memoryB" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9c5a1"/><stop offset=".55" stop-color="#617768"/><stop offset="1" stop-color="#d9ac80"/></linearGradient>
+ <linearGradient id="memoryC" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d4bad5"/><stop offset=".6" stop-color="#866f8d"/><stop offset="1" stop-color="#48556d"/></linearGradient>
+ <linearGradient id="memoryD" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2d4aa"/><stop offset=".6" stop-color="#9e8b71"/><stop offset="1" stop-color="#41584f"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="38"/></filter><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="24" stdDeviation="25" flood-color="#000" flood-opacity=".58"/></filter>
+ <clipPath id="widget"><rect x="421" y="333" width="755" height="360" rx="36"/></clipPath>
+ <clipPath id="bigPhoto"><rect x="439" y="351" width="314" height="324" rx="25"/></clipPath>
+ <clipPath id="mem1"><circle cx="845" cy="477" r="9"/></clipPath><clipPath id="mem2"><circle cx="1037" cy="477" r="9"/></clipPath><clipPath id="mem3"><circle cx="941" cy="513" r="9"/></clipPath><clipPath id="mem4"><circle cx="1096" cy="550" r="9"/></clipPath>
+</defs>
+<rect width="1500" height="900" fill="url(#bg)"/><circle cx="1180" cy="230" r="200" fill="#8e727c" opacity=".18" filter="url(#blur)"/><circle cx="337" cy="720" r="185" fill="#78867d" opacity=".14" filter="url(#blur)"/>
+<text x="105" y="88" fill="#aaa8a9" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">YEAR IN DOTS  /  WIDGET SAMPLE</text><text x="105" y="150" fill="#fff" font-family="Georgia,serif" font-size="46">Your photo + month memories</text><text x="107" y="187" fill="#aaa7a9" font-family="Arial,sans-serif" font-size="16">The month dots stay in place. A photo memory turns its date dot into a tiny photo.</text>
+<!-- home screen preview -->
+<rect x="293" y="244" width="1019" height="516" rx="38" fill="#22242b" stroke="#56575d" stroke-opacity=".38"/><circle cx="1153" cy="323" r="165" fill="#b78587" opacity=".17" filter="url(#blur)"/><circle cx="361" cy="711" r="148" fill="#75897c" opacity=".16" filter="url(#blur)"/>
+<!-- widget -->
+<g filter="url(#shadow)"><rect x="421" y="333" width="755" height="360" rx="36" fill="url(#glass)" stroke="#fff" stroke-opacity=".43" stroke-width="1.5"/></g>
+<g clip-path="url(#widget)"><circle cx="1100" cy="342" r="130" fill="#efd1c0" opacity=".2" filter="url(#blur)"/><circle cx="470" cy="694" r="118" fill="#b9c4ca" opacity=".13" filter="url(#blur)"/></g>
+<!-- permanent personal photo -->
+<g clip-path="url(#bigPhoto)"><rect x="439" y="351" width="314" height="324" fill="url(#mainPhoto)"/><circle cx="679" cy="399" r="57" fill="#ffddb8" opacity=".73"/><path d="M421 582 Q492 500 553 563 T659 540 T778 586 V692 H421Z" fill="#344a52" opacity=".86"/><path d="M421 627 Q495 565 562 615 T669 590 T778 632 V698 H421Z" fill="#1c2931" opacity=".82"/><circle cx="548" cy="505" r="34" fill="#47353a" opacity=".86"/><path d="M503 595 Q507 535 548 536 Q591 537 595 596Z" fill="#5c484a" opacity=".92"/></g>
+<rect x="455" y="367" width="100" height="25" rx="13" fill="#111216" fill-opacity=".58" stroke="#fff" stroke-opacity=".25"/><circle cx="470" cy="379" r="3" fill="#f0c9ae"/><text x="480" y="383" fill="#fff" font-family="Arial,sans-serif" font-size="9" letter-spacing=".8">YOUR PHOTO</text>
+<!-- month panel -->
+<text x="788" y="382" fill="#fff" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">JULY 2026</text><text x="788" y="408" fill="#e5e0e1" font-family="Arial,sans-serif" font-size="11">31 days · 4 photo memories</text>
+<!-- weekday hints -->
+<g fill="#bbb8bf" font-family="Arial,sans-serif" font-size="8" text-anchor="middle"><text x="806" y="434">M</text><text x="845" y="434">T</text><text x="883" y="434">W</text><text x="922" y="434">T</text><text x="960" y="434">F</text><text x="999" y="434">S</text><text x="1037" y="434">S</text><text x="1076" y="434">•</text></g>
+<!-- dots in an 8-column month grid, 31 days; 4 photo days replace dot with tiny crop -->
+<g fill="#f5f2f0" opacity=".74">
+ <circle cx="806" cy="453" r="4"/><circle cx="883" cy="453" r="4"/><circle cx="922" cy="453" r="4"/><circle cx="960" cy="453" r="4"/><circle cx="999" cy="453" r="4"/><circle cx="1076" cy="453" r="4"/>
+ <circle cx="806" cy="477" r="4"/><circle cx="883" cy="477" r="4"/><circle cx="922" cy="477" r="4"/><circle cx="960" cy="477" r="4"/><circle cx="999" cy="477" r="4"/><circle cx="1076" cy="477" r="4"/>
+ <circle cx="806" cy="501" r="4"/><circle cx="883" cy="501" r="4"/><circle cx="922" cy="501" r="4"/><circle cx="960" cy="501" r="4"/><circle cx="999" cy="501" r="4"/><circle cx="1037" cy="501" r="4"/><circle cx="1076" cy="501" r="4"/>
+ <circle cx="806" cy="525" r="4"/><circle cx="845" cy="525" r="4"/><circle cx="883" cy="525" r="4"/><circle cx="922" cy="525" r="4"/><circle cx="960" cy="525" r="4"/><circle cx="999" cy="525" r="4"/><circle cx="1037" cy="525" r="4"/><circle cx="1076" cy="525" r="4"/>
+ <circle cx="806" cy="549" r="4"/><circle cx="883" cy="549" r="4"/><circle cx="922" cy="549" r="4"/><circle cx="960" cy="549" r="4"/><circle cx="999" cy="549" r="4"/><circle cx="1037" cy="549" r="4"/><circle cx="1076" cy="549" r="4"/>
+</g>
+<!-- image memories crop exactly replaces the date dot -->
+<circle cx="845" cy="477" r="10.4" fill="#fff" opacity=".9"/><rect x="835" y="467" width="20" height="20" fill="url(#memoryA)" clip-path="url(#mem1)"/><circle cx="845" cy="477" r="9" fill="none" stroke="#fff" stroke-width="1.5"/>
+<circle cx="1037" cy="477" r="10.4" fill="#fff" opacity=".9"/><rect x="1027" y="467" width="20" height="20" fill="url(#memoryB)" clip-path="url(#mem2)"/><circle cx="1037" cy="477" r="9" fill="none" stroke="#fff" stroke-width="1.5"/>
+<circle cx="941" cy="513" r="10.4" fill="#fff" opacity=".9"/><rect x="931" y="503" width="20" height="20" fill="url(#memoryC)" clip-path="url(#mem3)"/><circle cx="941" cy="513" r="9" fill="none" stroke="#fff" stroke-width="1.5"/>
+<circle cx="1096" cy="550" r="10.4" fill="#fff" opacity=".9"/><rect x="1086" y="540" width="20" height="20" fill="url(#memoryD)" clip-path="url(#mem4)"/><circle cx="1096" cy="550" r="9" fill="none" stroke="#fff" stroke-width="1.5"/>
+<!-- today ring and footer -->
+<circle cx="960" cy="549" r="7" fill="none" stroke="#f1d2b7" stroke-width="1.2"/><text x="788" y="601" fill="#e8e4e4" font-family="Arial,sans-serif" font-size="10">Photos replace dots only on memory dates</text><text x="788" y="624" fill="#aaa6aa" font-family="Arial,sans-serif" font-size="9">Tap a photo dot to open that day's memory</text>
+<!-- explanation -->
+<text x="421" y="812" fill="#f0eded" font-family="Arial,sans-serif" font-size="17" font-weight="600">Same widget, with your month memories visible</text><text x="421" y="842" fill="#aaa7ab" font-family="Arial,sans-serif" font-size="14">Your chosen large photo remains on the left. On the right, only dates with saved photos use mini photo dots.</text>
+<text x="105" y="875" fill="#85848b" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">SAMPLE UI  ·  4 × 2  ·  MEMORY PHOTO THUMBNAILS ARE PLACEHOLDERS</text>
+</svg>
